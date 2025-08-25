@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sapa Fawwaz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #6c5ce7, #00cec9);
+      color: #fff;
+      margin: 0;
+      padding: 50px;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    button {
+      background: #0984e3;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #74b9ff;
+    }
+    #pesan, #pertanyaan, #jawaban {
+      margin-top: 30px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Website random 🎉</h1>
+  <p>halo waz!</p>
+  
+  <button onclick="sapa()">opo ca?</button>
+
+  <div id="pesan"></div>
+  <div id="pertanyaan"></div>
+  <div id="jawaban"></div>
+
+  <script>
+    function sapa() {
+      document.getElementById("pesan").innerText = "Halo Fawwaz! Semoga harimu menyenangkan 😁";
+      document.getElementById("pertanyaan").innerText = "Lagi nggarap waz:v?";
+      document.getElementById("jawaban").innerHTML = `
+        <button onclick="jawab('hoo')">Hoo</button>
+        <button onclick="jawab('ora')">Ora</button>
+      `;
+    }
+
+    function jawab(pilihan) {
+      if (pilihan === "hoo") {
+        document.getElementById("pesan").innerText = "Mantap Waz! Semangat terus 💪🔥";
+      } else {
+        document.getElementById("pesan").innerText = "Wkwkwk santai wae waz 😂";
+      }
+      document.getElementById("pertanyaan").innerText = "";
+      document.getElementById("jawaban").innerText = "";
+    }
+  </script>
+</body>
+</html>
