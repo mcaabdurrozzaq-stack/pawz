@@ -7,41 +7,68 @@
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      background: linear-gradient(135deg, #6c5ce7, #00cec9);
+      background: linear-gradient(270deg, #6c5ce7, #00cec9, #fd79a8);
+      background-size: 600% 600%;
+      animation: gradientBG 10s ease infinite;
       color: #fff;
       margin: 0;
       padding: 50px;
     }
-    h1 {
-      font-size: 40px;
-      margin-bottom: 10px;
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
     }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+      animation: fadeIn 2s ease-out;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 20px;
+      animation: fadeIn 3s ease-out;
+    }
+
     button {
       background: #0984e3;
       color: white;
       border: none;
-      padding: 12px 24px;
+      padding: 14px 28px;
       font-size: 18px;
-      border-radius: 8px;
+      border-radius: 10px;
       cursor: pointer;
       margin: 10px;
       transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
     }
     button:hover {
       background: #74b9ff;
+      transform: scale(1.1);
     }
+
     #pesan, #pertanyaan, #jawaban {
       margin-top: 30px;
       font-size: 22px;
       font-weight: bold;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
   </style>
 </head>
 <body>
-  <h1>Website random 🎉</h1>
-  <p>halo waz!</p>
+  <h1>🎉 Website Random Fawwaz 🎉</h1>
+  <p>Halo waz! Welcome di webmu 🤩</p>
   
-  <button onclick="sapa()">opo ca?</button>
+  <button onclick="sapa()">Opo ca?</button>
 
   <div id="pesan"></div>
   <div id="pertanyaan"></div>
@@ -52,20 +79,4 @@
       document.getElementById("pesan").innerText = "Halo Fawwaz! Semoga harimu menyenangkan 😁";
       document.getElementById("pertanyaan").innerText = "Lagi nggarap waz:v?";
       document.getElementById("jawaban").innerHTML = `
-        <button onclick="jawab('hoo')">Hoo</button>
-        <button onclick="jawab('ora')">Ora</button>
-      `;
-    }
-
-    function jawab(pilihan) {
-      if (pilihan === "hoo") {
-        document.getElementById("pesan").innerText = "Mantap Waz! Semangat terus 💪🔥";
-      } else {
-        document.getElementById("pesan").innerText = "Wkwkwk santai wae waz 😂";
-      }
-      document.getElementById("pertanyaan").innerText = "";
-      document.getElementById("jawaban").innerText = "";
-    }
-  </script>
-</body>
-</html>
+        <button onclick="jawab('hoo')">Hoo 👍</
